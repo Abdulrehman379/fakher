@@ -50,7 +50,7 @@ const Page: React.FC = () => {
             <img
               src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
               alt="Purple themed workspace"
-              className="mx-auto rounded-2xl shadow-2xl w-full max-w-3xl"
+              className="mx-auto rounded-2xl shadow-2xl w-128 max-w-3xl"
             />
             <p className="text-gray-700 text-lg">
               🚀 Next.js aur Tailwind CSS ka perfect combination for modern web development.
